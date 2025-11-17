@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Flexbox Pricing Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Sono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        font-family: "Sono", sans-serif;
+      }
+      .pricing-container{
+          width: 100vw;
+          height: 100vh;
+          display:flex;
+          flex-direction: row;
+          justify-content: center;
+          align-items: center;
+          flex-wrap: wrap;
+          gap: 30px;
+          border-radius: 10px;
+          
+        }
+      .pricing-plan{
+        flex-grow:0;
+        min-width: 200px;
+        max-width: 400px;
+        min-height: 400px;
+        display: flex;
+        flex-direction: column;
+        background-color: #ffffff;
+        box-shadow: 1px 1px 8px 1px;
+
+        justify-content: flex-start;
+        gap: 15px; 
+        border-radius: 10px;
+        
+      }
+      .plan-title{
+         width: 100%;
+         height:60px;
+         align-content: center;
+         background: linear-gradient(to right, rgb(255, 0, 242), rgb(128, 0, 255), violet);  
+         text-align: center;  
+         border-radius: 10px 10px 0px 0px;
+         font-size:x-large;
+         color:antiquewhite
+      }
+      .plan-price{
+
+        align-self: center;
+        font-size:50px;
+        background: linear-gradient(to right, #fb04bd 50%, rgb(51, 60, 230));
+         /* Required for WebKit browsers (Chrome, Safari) */
+        background-clip: text;
+        color: transparent; /* This lets the gradient show through */
+        
+      }
+      .plan-features{
+         display: flex;
+         flex-direction: column;
+         align-items: center;
+         margin: auto;
+         list-style-type: none;  
+         width: 100%;
+         padding: 0;
+         color: #e31ea8;      
+        
+      }
+      .plan-button{
+        align-self: center;
+         min-width: 50%;
+         max-width: 70%;
+         min-height: 60px;
+         margin-top: auto;
+         border-radius: 10px;
+         box-shadow: 2px 2px  ;
+         background-color: #fb04bd;
+         font-size: large;
+         color: aliceblue;
+      }
+      .plan-features li {
+      padding: 8px 0; /* add some vertical space */
+      border-bottom: 1px solid #000000; /* line between items */
+      border-top: 1px solid #090808; 
+      width: 70%;
+      text-align: center;
+
+      }
+      /* Hint: What can you do with a media query and flexbox? */
+      
+      @media (max-width: 600px) {
+       .pricing-plan {
+       flex: 1 1 50%; /* On small screens, each card takes full width */
+   }
+}
+    </style>
+  </head>
+
+  <body>
+    <div class="pricing-container">
+      <div class="pricing-plan">
+        <div class="plan-title">Basic</div>
+        <div class="plan-price">$9.99/month</div>
+        <ul class="plan-features">
+          <li> 10GB Storage</li>
+          <li> 1 User</li>
+          <li> Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title">Standard</div>
+        <div class="plan-price">$19.99/month</div>
+        <ul class="plan-features">
+          <li> 50GB Storage</li>
+          <li> 5 Users</li>
+          <li> Phone &amp; Email Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+      <div class="pricing-plan">
+        <div class="plan-title">Premium</div>
+        <div class="plan-price">$49.99/month</div>
+        <ul class="plan-features">
+          <li> 100GB Storage</li>
+          <li> 10 Users</li>
+          <li> 24/7 Support</li>
+        </ul>
+        <button class="plan-button">Sign Up</button>
+      </div>
+    </div>
+  </body>
+</html>
